@@ -2,12 +2,17 @@
   {
     "name": "Yanju Chen",
     "url": "https://chyanju.github.io/",
-    "role": "PhD"
+    "role": "PhD",
+    "alumni": true,
+    "placement": "Postdoc, UC San Diego"
   },
   {
     "name": "Junrui Liu",
     "url": "https://junrui-liu.github.io/",
-    "role": "PhD"
+    "role": "PhD",
+    "alumni": true,
+    "placement": "Assistant Professor, Cal Poly",
+    "placement_url": "https://www.calpoly.edu/"
   },
   {
     "name": "Hongbo Wen",
@@ -16,7 +21,7 @@
   },
   {
     "name": "Hanzhi Liu",
-    "url": "#",
+    "url": "https://uc.sb/",
     "role": "PhD"
   }
 ]

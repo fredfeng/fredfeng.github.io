@@ -1,0 +1,30 @@
+[
+  {
+    "code": "CS 160",
+    "title": "Compilers",
+    "url": "https://github.com/fredfeng/CS160",
+    "level": "Undergraduate",
+    "description": "Students build a complete compiler in Python for ChocoPy, a statically typed subset of Python, targeting x86-64 through LLVM. Covers lexing, parsing, type checking, runtime organization, SSA, dataflow analysis, optimization, and register allocation."
+  },
+  {
+    "code": "CS 292C",
+    "title": "Formal Methods for Agentic Programming",
+    "url": "https://github.com/fredfeng/CS292C",
+    "level": "Graduate",
+    "description": "Graduate seminar exploring formal verification of AI coding agents. Covers agent architectures, Hoare logic, SAT/SMT solvers, static analysis, security of agentic systems, and runtime guardrails."
+  },
+  {
+    "code": "CS 162",
+    "title": "Programming Languages",
+    "url": "https://github.com/fredfeng/CS162",
+    "level": "Undergraduate",
+    "description": "Undergraduate course on programming language foundations. Students build a language from scratch, covering lambda calculus, operational semantics, type checking, type inference, and polymorphism."
+  },
+  {
+    "code": "CS 190J",
+    "title": "Blockchain Technologies and Security",
+    "url": "https://github.com/fredfeng/CS190-blockchain",
+    "level": "Undergraduate",
+    "description": "Hands-on exploration of blockchain systems and DeFi. Covers Ethereum, Solidity, smart contract patterns, AMMs, lending protocols, MEV, layer-2 scaling, and security case studies."
+  }
+]

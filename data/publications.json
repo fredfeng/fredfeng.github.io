@@ -1,5 +1,33 @@
 [
   {
+    "authors": "Yanju Chen, Ying Li, Bosi Zhang, Hanzhi Liu, Hongbo Wen, Yufei Ding, Yuan Tian, Yu Feng",
+    "title": "Automated Security Analysis for Agentic Workflows",
+    "venue": "ICSE",
+    "year": 2027,
+    "url": "#"
+  },
+  {
+    "authors": "Hongbo Wen, Ying Li, Hanzhi Liu, Chaofan Shou, Yanju Chen, Yuan Tian, Yu Feng",
+    "title": "Interpretable Security Analysis of Agent Skills",
+    "venue": "ICSE",
+    "year": 2027,
+    "url": "#"
+  },
+  {
+    "authors": "Hongbo Wen, Jingyu Ke, Hanzhi Liu, Yanju Chen, Yu Feng",
+    "title": "Revealing Semantic Gaps in Zero-Knowledge Virtual Machines via Obligation-Targeted Semantic Fuzzing",
+    "venue": "NDSS",
+    "year": 2027,
+    "url": "#"
+  },
+  {
+    "authors": "Hongbo Wen, Hanzhi Liu, Yanju Chen, Jingyu Ke, Dahlia Malkhi, Yu Feng",
+    "title": "Thunderbolt: Fast Asynchronous Off-Chain Bitcoin Transfers",
+    "venue": "CCS",
+    "year": 2026,
+    "url": "#"
+  },
+  {
     "authors": "Junrui Liu, Jiaxin Song, Yanning Chen, Hanzhi Liu, Hongbo Wen, Luke Pearson, Yanju Chen, Yu Feng",
     "title": "Tabby: A Synthesis-Aided Compiler for High-Performance Zero-Knowledge Proof Circuits",
     "venue": "OOPSLA",
