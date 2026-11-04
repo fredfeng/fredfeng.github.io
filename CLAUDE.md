@@ -11,7 +11,7 @@ This is Yu Feng's academic homepage hosted via GitHub Pages at `fredfeng.github.
 Edit content in `data/*.json` (profile, students, teaching, publications, awards, service), then run `python3 build.py` to regenerate `index.html`. Do not hand-edit `index.html` — the next build overwrites it. Layout, CSS and JS live inside `build.py`. Push to `master` to deploy via GitHub Pages.
 
 - **Publications**: newest first in `data/publications.json`; `url: "#"` means no link yet. Venue labels and area colors (PL / Security / SE) come from `VENUE_SHORT` and `VENUE_AREA` in `build.py` — add new venues there.
-- **CV**: `python3 build_cv.py` regenerates `cv.pdf` (one page) from the same `data/` files, using headless Google Chrome. Selected publications = the last 3 years plus award papers; the font shrinks automatically to fit one page.
+- **CV**: `python3 build_cv.py` regenerates `cv.pdf` (one page, local only: it is in .gitignore and not published) from the same `data/` files, using headless Google Chrome. Selected publications = the last 3 years plus award papers; the font shrinks automatically to fit one page.
 - **Preview**: `python3 -m http.server 8765` and open http://localhost:8765
 
 ## Site Structure
