@@ -837,6 +837,7 @@ def build():
           <p class="hero-role">{profile["title"]} of {profile["department"]}, <a href="{profile["university_url"]}" target="_blank" rel="noopener">{profile["university"]}</a></p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="mailto:{profile["email"]}"><i class="fa-solid fa-envelope"></i> Email</a>
+            <a class="btn" href="/cv.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i> CV</a>
             <a class="btn" href="{profile["scholar"]}" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i> Scholar</a>
             <a class="btn" href="{profile["github"]}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
             <a class="btn" href="{profile["twitter"]}" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i> {twitter_handle}</a>
