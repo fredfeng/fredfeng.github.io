@@ -20,7 +20,7 @@ def load_json(filename):
 # ---------------------------------------------------------------------------
 VENUE_SHORT = {
     'IEEE Security & Privacy (Oakland)': 'S&P',
-    'USENIX Security': 'USENIX',
+    'USENIX Security': 'USENIX Security',
     'PVLDB': 'VLDB',
 }
 VENUE_AREA = {
@@ -128,7 +128,7 @@ def build_pub_item(p):
     search_text = f'{title} {p["authors"]} {venue} {short} {p["year"]}'.lower()
     return f'''
           <li class="pub" data-area="{area}" data-award="{1 if p.get("award") else 0}" data-search="{esc_attr(search_text)}">
-            <span class="venue venue-{area}" title="{esc_attr(venue)} {p["year"]}">{_html.escape(short)}&thinsp;&rsquo;{yy}</span>
+            <span class="venue venue-{area}" title="{esc_attr(venue)} {p["year"]}">{_html.escape(short)}&#8239;&rsquo;{yy}</span>
             <div class="pub-body">
               <div class="pub-title">{title_html}</div>
               <div class="pub-authors">{format_authors(p["authors"])}{meta}</div>
@@ -548,9 +548,9 @@ CSS = r'''
     .pub + .pub { margin-top: 1px; }
     .venue {
       align-self: start; margin-top: 2px;
-      font-family: var(--mono); font-size: 11px; font-weight: 600; line-height: 1;
-      padding: 5px 0; border-radius: 5px; text-align: center; white-space: nowrap;
-      letter-spacing: -0.01em;
+      font-family: var(--mono); font-size: 11px; font-weight: 600;
+      padding: 5px 4px; border-radius: 5px; text-align: center; line-height: 1.25;
+      letter-spacing: -0.01em; text-wrap: balance;
     }
     .venue-pl { color: var(--pl); background: var(--pl-bg); }
     .venue-sec { color: var(--sec); background: var(--sec-bg); }
@@ -635,7 +635,7 @@ CSS = r'''
       .pub-year { grid-template-columns: 1fr; }
       .pub-year-label { position: static; padding: 14px 0 2px; }
       .pub { grid-template-columns: 1fr; gap: 6px; }
-      .venue { justify-self: start; padding: 4px 7px; }
+      .venue { justify-self: start; padding: 4px 7px; white-space: nowrap; }
       .search { flex: 1 1 100%; }
       .awards { grid-template-columns: 1fr; }
       .service-row { grid-template-columns: 1fr; gap: 8px; }

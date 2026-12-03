@@ -755,9 +755,9 @@
     .pub + .pub { margin-top: 1px; }
     .venue {
       align-self: start; margin-top: 2px;
-      font-family: var(--mono); font-size: 11px; font-weight: 600; line-height: 1;
-      padding: 5px 0; border-radius: 5px; text-align: center; white-space: nowrap;
-      letter-spacing: -0.01em;
+      font-family: var(--mono); font-size: 11px; font-weight: 600;
+      padding: 5px 4px; border-radius: 5px; text-align: center; line-height: 1.25;
+      letter-spacing: -0.01em; text-wrap: balance;
     }
     .venue-pl { color: var(--pl); background: var(--pl-bg); }
     .venue-sec { color: var(--sec); background: var(--sec-bg); }
@@ -842,7 +842,7 @@
       .pub-year { grid-template-columns: 1fr; }
       .pub-year-label { position: static; padding: 14px 0 2px; }
       .pub { grid-template-columns: 1fr; gap: 6px; }
-      .venue { justify-self: start; padding: 4px 7px; }
+      .venue { justify-self: start; padding: 4px 7px; white-space: nowrap; }
       .search { flex: 1 1 100%; }
       .awards { grid-template-columns: 1fr; }
       .service-row { grid-template-columns: 1fr; gap: 8px; }
@@ -1010,36 +1010,36 @@
         <div class="pub-year" data-year="2027">
           <div class="pub-year-label">2027</div>
           <ol class="pub-list">
-          <li class="pub" data-area="sec" data-award="0" data-search="beyond blind trust and blind clicks: lattice refinement for mcp authorization ying li, yanju chen, peiran wang, isaac khabra, faysal hossain shezan, yu feng, yuan tian usenix security usenix 2027">
-            <span class="venue venue-sec" title="USENIX Security 2027">USENIX&thinsp;&rsquo;27</span>
+          <li class="pub" data-area="sec" data-award="0" data-search="beyond blind trust and blind clicks: lattice refinement for mcp authorization ying li, yanju chen, peiran wang, isaac khabra, faysal hossain shezan, yu feng, yuan tian usenix security usenix security 2027">
+            <span class="venue venue-sec" title="USENIX Security 2027">USENIX Security&#8239;&rsquo;27</span>
             <div class="pub-body">
               <div class="pub-title">Beyond Blind Trust and Blind Clicks: Lattice Refinement for MCP Authorization</div>
               <div class="pub-authors">Ying Li, Yanju Chen, Peiran Wang, Isaac Khabra, Faysal Hossain Shezan, <span class="me">Yu Feng</span>, Yuan Tian</div>
             </div>
           </li>
-          <li class="pub" data-area="sec" data-award="0" data-search="when skills break their own rules: semantic fuzzing for agent specification violations ying li, hongbo wen, yanju chen, hanzhi liu, yuan tian, yu feng usenix security usenix 2027">
-            <span class="venue venue-sec" title="USENIX Security 2027">USENIX&thinsp;&rsquo;27</span>
+          <li class="pub" data-area="sec" data-award="0" data-search="when skills break their own rules: semantic fuzzing for agent specification violations ying li, hongbo wen, yanju chen, hanzhi liu, yuan tian, yu feng usenix security usenix security 2027">
+            <span class="venue venue-sec" title="USENIX Security 2027">USENIX Security&#8239;&rsquo;27</span>
             <div class="pub-body">
               <div class="pub-title">When Skills Break Their Own Rules: Semantic Fuzzing for Agent Specification Violations</div>
               <div class="pub-authors">Ying Li, Hongbo Wen, Yanju Chen, Hanzhi Liu, Yuan Tian, <span class="me">Yu Feng</span></div>
             </div>
           </li>
           <li class="pub" data-area="se" data-award="0" data-search="automated safety analysis for agentic workflows yanju chen, ying li, bosi zhang, hanzhi liu, hongbo wen, yufei ding, yuan tian, yu feng icse icse 2027">
-            <span class="venue venue-se" title="ICSE 2027">ICSE&thinsp;&rsquo;27</span>
+            <span class="venue venue-se" title="ICSE 2027">ICSE&#8239;&rsquo;27</span>
             <div class="pub-body">
               <div class="pub-title">Automated Safety Analysis for Agentic Workflows</div>
               <div class="pub-authors">Yanju Chen, Ying Li, Bosi Zhang, Hanzhi Liu, Hongbo Wen, Yufei Ding, Yuan Tian, <span class="me">Yu Feng</span></div>
             </div>
           </li>
           <li class="pub" data-area="se" data-award="0" data-search="interpretable security analysis of agent skills hongbo wen, ying li, hanzhi liu, chaofan shou, yanju chen, yuan tian, yu feng icse icse 2027">
-            <span class="venue venue-se" title="ICSE 2027">ICSE&thinsp;&rsquo;27</span>
+            <span class="venue venue-se" title="ICSE 2027">ICSE&#8239;&rsquo;27</span>
             <div class="pub-body">
               <div class="pub-title">Interpretable Security Analysis of Agent Skills</div>
               <div class="pub-authors">Hongbo Wen, Ying Li, Hanzhi Liu, Chaofan Shou, Yanju Chen, Yuan Tian, <span class="me">Yu Feng</span></div>
             </div>
           </li>
           <li class="pub" data-area="sec" data-award="0" data-search="revealing semantic gaps in zero-knowledge virtual machines via obligation-targeted semantic fuzzing hongbo wen, jingyu ke, hanzhi liu, yanju chen, yu feng ndss ndss 2027">
-            <span class="venue venue-sec" title="NDSS 2027">NDSS&thinsp;&rsquo;27</span>
+            <span class="venue venue-sec" title="NDSS 2027">NDSS&#8239;&rsquo;27</span>
             <div class="pub-body">
               <div class="pub-title">Revealing Semantic Gaps in Zero-Knowledge Virtual Machines via Obligation-Targeted Semantic Fuzzing</div>
               <div class="pub-authors">Hongbo Wen, Jingyu Ke, Hanzhi Liu, Yanju Chen, <span class="me">Yu Feng</span></div>
@@ -1052,7 +1052,7 @@
           <div class="pub-year-label">2026</div>
           <ol class="pub-list">
           <li class="pub" data-area="sec" data-award="0" data-search="thunderbolt: fast asynchronous off-chain bitcoin transfers hongbo wen, hanzhi liu, yanju chen, jingyu ke, dahlia malkhi, yu feng ccs ccs 2026">
-            <span class="venue venue-sec" title="CCS 2026">CCS&thinsp;&rsquo;26</span>
+            <span class="venue venue-sec" title="CCS 2026">CCS&#8239;&rsquo;26</span>
             <div class="pub-body">
               <div class="pub-title">Thunderbolt: Fast Asynchronous Off-Chain Bitcoin Transfers</div>
               <div class="pub-authors">Hongbo Wen, Hanzhi Liu, Yanju Chen, Jingyu Ke, Dahlia Malkhi, <span class="me">Yu Feng</span></div>
@@ -1065,21 +1065,21 @@
           <div class="pub-year-label">2025</div>
           <ol class="pub-list">
           <li class="pub" data-area="pl" data-award="0" data-search="tabby: a synthesis-aided compiler for high-performance zero-knowledge proof circuits junrui liu, jiaxin song, yanning chen, hanzhi liu, hongbo wen, luke pearson, yanju chen, yu feng oopsla oopsla 2025">
-            <span class="venue venue-pl" title="OOPSLA 2025">OOPSLA&thinsp;&rsquo;25</span>
+            <span class="venue venue-pl" title="OOPSLA 2025">OOPSLA&#8239;&rsquo;25</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3763110" target="_blank" rel="noopener">Tabby: A Synthesis-Aided Compiler for High-Performance Zero-Knowledge Proof Circuits</a></div>
               <div class="pub-authors">Junrui Liu, Jiaxin Song, Yanning Chen, Hanzhi Liu, Hongbo Wen, Luke Pearson, Yanju Chen, <span class="me">Yu Feng</span><span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/10.1145/3763110" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="se" data-award="0" data-search="automated repair of openid connect programs tamjid al rahat, yanju chen, yu feng, yuan tian ase ase 2025">
-            <span class="venue venue-se" title="ASE 2025">ASE&thinsp;&rsquo;25</span>
+            <span class="venue venue-se" title="ASE 2025">ASE&#8239;&rsquo;25</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://conf.researchr.org/details/ase-2025/ase-2025-papers/206/Automated-Repair-of-OpenID-Connect-Programs" target="_blank" rel="noopener">Automated Repair of OpenID Connect Programs</a></div>
               <div class="pub-authors">Tamjid Al Rahat, Yanju Chen, <span class="me">Yu Feng</span>, Yuan Tian<span class="pub-meta"><a class="pub-link" href="https://conf.researchr.org/details/ase-2025/ase-2025-papers/206/Automated-Repair-of-OpenID-Connect-Programs" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="sec" data-award="0" data-search="tessel: an optimizing compiler for efficient zero-knowledge circuits junrui liu, jiaxin song, yanning chen, hanzhi liu, hongbo wen, yanju chen, yu feng sbc sbc 2025">
-            <span class="venue venue-sec" title="SBC 2025">SBC&thinsp;&rsquo;25</span>
+            <span class="venue venue-sec" title="SBC 2025">SBC&#8239;&rsquo;25</span>
             <div class="pub-body">
               <div class="pub-title">Tessel: An Optimizing Compiler for Efficient Zero-Knowledge Circuits</div>
               <div class="pub-authors">Junrui Liu, Jiaxin Song, Yanning Chen, Hanzhi Liu, Hongbo Wen, Yanju Chen, <span class="me">Yu Feng</span></div>
@@ -1092,35 +1092,35 @@
           <div class="pub-year-label">2024</div>
           <ol class="pub-list">
           <li class="pub" data-area="sec" data-award="0" data-search="foray: towards effective attack synthesis against deep logical vulnerabilities in defi protocols hongbo wen, hanzhi liu, jiaxin song, yanju chen, wenbo guo, yu feng ccs ccs 2024">
-            <span class="venue venue-sec" title="CCS 2024">CCS&thinsp;&rsquo;24</span>
+            <span class="venue venue-sec" title="CCS 2024">CCS&#8239;&rsquo;24</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3658644.3690293" target="_blank" rel="noopener">FORAY: Towards Effective Attack Synthesis against Deep Logical Vulnerabilities in DeFi Protocols</a></div>
               <div class="pub-authors">Hongbo Wen, Hanzhi Liu, Jiaxin Song, Yanju Chen, Wenbo Guo, <span class="me">Yu Feng</span><span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3658644.3690293" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="sec" data-award="0" data-search="authsaber: automated safety verification of openid connect programs tamjid al rahat, yu feng, yuan tian ccs ccs 2024">
-            <span class="venue venue-sec" title="CCS 2024">CCS&thinsp;&rsquo;24</span>
+            <span class="venue venue-sec" title="CCS 2024">CCS&#8239;&rsquo;24</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3658644.3670318" target="_blank" rel="noopener">AuthSaber: Automated Safety Verification of OpenID Connect Programs</a></div>
               <div class="pub-authors">Tamjid Al Rahat, <span class="me">Yu Feng</span>, Yuan Tian<span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3658644.3670318" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="se" data-award="0" data-search="refinement types for visualization junrui liu, jingtao xia, nicholas brown, yanju chen, yu feng ase ase 2024">
-            <span class="venue venue-se" title="ASE 2024">ASE&thinsp;&rsquo;24</span>
+            <span class="venue venue-se" title="ASE 2024">ASE&#8239;&rsquo;24</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3691620.3695550" target="_blank" rel="noopener">Refinement Types for Visualization</a></div>
               <div class="pub-authors">Junrui Liu, Jingtao Xia, Nicholas Brown, Yanju Chen, <span class="me">Yu Feng</span><span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3691620.3695550" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="sec" data-award="0" data-search="certifying zero-knowledge circuits with refinement types junrui liu, hanzhi liu, ian kretz, bryan tan, jonathan wang, yi sun, luke pearson, anders miltner, isil dillig, yu feng ieee security &amp; privacy (oakland) s&amp;p 2024">
-            <span class="venue venue-sec" title="IEEE Security &amp; Privacy (Oakland) 2024">S&amp;P&thinsp;&rsquo;24</span>
+            <span class="venue venue-sec" title="IEEE Security &amp; Privacy (Oakland) 2024">S&amp;P&#8239;&rsquo;24</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://eprint.iacr.org/2023/547" target="_blank" rel="noopener">Certifying Zero-Knowledge Circuits with Refinement Types</a></div>
               <div class="pub-authors">Junrui Liu, Hanzhi Liu, Ian Kretz, Bryan Tan, Jonathan Wang, Yi Sun, Luke Pearson, Anders Miltner, Isil Dillig, <span class="me">Yu Feng</span><span class="pub-meta"><a class="pub-link" href="https://eprint.iacr.org/2023/547" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
-          <li class="pub" data-area="sec" data-award="0" data-search="practical security analysis of zero-knowledge proof circuits hongbo wen, jon stephens, yanju chen, kostas ferles, shankara pailoor, kyle charbonnet, isil dillig, yu feng usenix security usenix 2024">
-            <span class="venue venue-sec" title="USENIX Security 2024">USENIX&thinsp;&rsquo;24</span>
+          <li class="pub" data-area="sec" data-award="0" data-search="practical security analysis of zero-knowledge proof circuits hongbo wen, jon stephens, yanju chen, kostas ferles, shankara pailoor, kyle charbonnet, isil dillig, yu feng usenix security usenix security 2024">
+            <span class="venue venue-sec" title="USENIX Security 2024">USENIX Security&#8239;&rsquo;24</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://eprint.iacr.org/2023/190" target="_blank" rel="noopener">Practical Security Analysis of Zero-Knowledge Proof Circuits</a></div>
               <div class="pub-authors">Hongbo Wen, Jon Stephens, Yanju Chen, Kostas Ferles, Shankara Pailoor, Kyle Charbonnet, Isil Dillig, <span class="me">Yu Feng</span><span class="pub-meta"><a class="pub-link" href="https://eprint.iacr.org/2023/190" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
@@ -1133,21 +1133,21 @@
           <div class="pub-year-label">2023</div>
           <ol class="pub-list">
           <li class="pub" data-area="se" data-award="0" data-search="fast and reliable program synthesis via user interaction yanju chen, chenglong wang, xinyu wang, osbert bastani, yu feng ase ase 2023">
-            <span class="venue venue-se" title="ASE 2023">ASE&thinsp;&rsquo;23</span>
+            <span class="venue venue-se" title="ASE 2023">ASE&#8239;&rsquo;23</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://www.computer.org/csdl/proceedings-article/ase/2023/299600a963/1SBGDsstD1e" target="_blank" rel="noopener">Fast and Reliable Program Synthesis via User Interaction</a></div>
               <div class="pub-authors">Yanju Chen, Chenglong Wang, Xinyu Wang, Osbert Bastani, <span class="me">Yu Feng</span><span class="pub-meta"><a class="pub-link" href="https://www.computer.org/csdl/proceedings-article/ase/2023/299600a963/1SBGDsstD1e" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="conflict-driven synthesis for layout engines junrui liu, yanju chen, eric atkinson, yu feng, ras bodik pldi pldi 2023">
-            <span class="venue venue-pl" title="PLDI 2023">PLDI&thinsp;&rsquo;23</span>
+            <span class="venue venue-pl" title="PLDI 2023">PLDI&#8239;&rsquo;23</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3591246" target="_blank" rel="noopener">Conflict-Driven Synthesis for Layout Engines</a></div>
               <div class="pub-authors">Junrui Liu, Yanju Chen, Eric Atkinson, <span class="me">Yu Feng</span>, Ras Bodik<span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3591246" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="automated detection of under-constrained circuits in zero-knowledge proofs yanju chen, shankara pailoor, franklyn wang, clara rodríguez, jacob van geffen, jason morton, michael chu, brian gu, yu feng, isil dillig pldi pldi 2023">
-            <span class="venue venue-pl" title="PLDI 2023">PLDI&thinsp;&rsquo;23</span>
+            <span class="venue venue-pl" title="PLDI 2023">PLDI&#8239;&rsquo;23</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3591282" target="_blank" rel="noopener">Automated Detection of Under-constrained Circuits in Zero-Knowledge Proofs</a></div>
               <div class="pub-authors">Yanju Chen, Shankara Pailoor, Franklyn Wang, Clara Rodríguez, Jacob Van Geffen, Jason Morton, Michael Chu, Brian Gu, <span class="me">Yu Feng</span>, Isil Dillig<span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3591282" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
@@ -1160,56 +1160,56 @@
           <div class="pub-year-label">2022</div>
           <ol class="pub-list">
           <li class="pub" data-area="se" data-award="0" data-search="learning contract invariants using reinforcement learning junrui liu, yanju chen, bryan tan, isil dillig, yu feng ase ase 2022">
-            <span class="venue venue-se" title="ASE 2022">ASE&thinsp;&rsquo;22</span>
+            <span class="venue venue-se" title="ASE 2022">ASE&#8239;&rsquo;22</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3551349.3556962" target="_blank" rel="noopener">Learning Contract Invariants Using Reinforcement Learning</a></div>
               <div class="pub-authors">Junrui Liu, Yanju Chen, Bryan Tan, Isil Dillig, <span class="me">Yu Feng</span><span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3551349.3556962" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="sec" data-award="0" data-search="cerberus: query-driven scalable security checking for oauth service provider implementations tamjid al rahat, yu feng, yuan tian ccs ccs 2022">
-            <span class="venue venue-sec" title="CCS 2022">CCS&thinsp;&rsquo;22</span>
+            <span class="venue venue-sec" title="CCS 2022">CCS&#8239;&rsquo;22</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3548606.3559381" target="_blank" rel="noopener">Cerberus: Query-driven Scalable Security Checking for OAuth Service Provider Implementations</a></div>
               <div class="pub-authors">Tamjid Al Rahat, <span class="me">Yu Feng</span>, Yuan Tian<span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/10.1145/3548606.3559381" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="1" data-search="visualization question answering using introspective program synthesis yanju chen, xifeng yan, yu feng pldi pldi 2022">
-            <span class="venue venue-pl" title="PLDI 2022">PLDI&thinsp;&rsquo;22</span>
+            <span class="venue venue-pl" title="PLDI 2022">PLDI&#8239;&rsquo;22</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3519939.3523709" target="_blank" rel="noopener">Visualization Question Answering Using Introspective Program Synthesis</a></div>
               <div class="pub-authors">Yanju Chen, Xifeng Yan, <span class="me">Yu Feng</span><span class="pub-meta"><span class="pub-award"><i class="fa-solid fa-trophy"></i> Distinguished Paper Award</span><a class="pub-link" href="https://dl.acm.org/doi/10.1145/3519939.3523709" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="tree traversal synthesis using domain-specific symbolic compilation yanju chen, junrui liu, yu feng, ras bodik asplos asplos 2022">
-            <span class="venue venue-pl" title="ASPLOS 2022">ASPLOS&thinsp;&rsquo;22</span>
+            <span class="venue venue-pl" title="ASPLOS 2022">ASPLOS&#8239;&rsquo;22</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/hecate.pdf" target="_blank" rel="noopener">Tree Traversal Synthesis Using Domain-Specific Symbolic Compilation</a></div>
               <div class="pub-authors">Yanju Chen, Junrui Liu, <span class="me">Yu Feng</span>, Ras Bodik<span class="pub-meta"><a class="pub-link" href="/papers/hecate.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="soltype: refinement types for solidity bryan tan, benjamin mariano, shuvendu lahiri, isil dillig, yu feng popl popl 2022">
-            <span class="venue venue-pl" title="POPL 2022">POPL&thinsp;&rsquo;22</span>
+            <span class="venue venue-pl" title="POPL 2022">POPL&#8239;&rsquo;22</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/soltype.pdf" target="_blank" rel="noopener">SolType: Refinement Types for Solidity</a></div>
               <div class="pub-authors">Bryan Tan, Benjamin Mariano, Shuvendu Lahiri, Isil Dillig, <span class="me">Yu Feng</span><span class="pub-meta"><a class="pub-link" href="/papers/soltype.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="automated transpilation of imperative to functional code using neural-guided program synthesis benjamin mariano, yanju chen, yu feng, greg durrett, isil dillig oopsla oopsla 2022">
-            <span class="venue venue-pl" title="OOPSLA 2022">OOPSLA&thinsp;&rsquo;22</span>
+            <span class="venue venue-pl" title="OOPSLA 2022">OOPSLA&#8239;&rsquo;22</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3527315" target="_blank" rel="noopener">Automated Transpilation of Imperative to Functional Code using Neural-Guided Program Synthesis</a></div>
               <div class="pub-authors">Benjamin Mariano, Yanju Chen, <span class="me">Yu Feng</span>, Greg Durrett, Isil Dillig<span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3527315" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="synthesis-powered optimization of smart contracts via data type refactoring yuepeng wang, maruth goyal, james dong, yanju chen, yu feng, isil dillig oopsla oopsla 2022">
-            <span class="venue venue-pl" title="OOPSLA 2022">OOPSLA&thinsp;&rsquo;22</span>
+            <span class="venue venue-pl" title="OOPSLA 2022">OOPSLA&#8239;&rsquo;22</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3563308" target="_blank" rel="noopener">Synthesis-Powered Optimization of Smart Contracts via Data Type Refactoring</a></div>
               <div class="pub-authors">Yuepeng Wang, Maruth Goyal, James Dong, Yanju Chen, <span class="me">Yu Feng</span>, Isil Dillig<span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3563308" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="sec" data-award="0" data-search="sailfish: vetting smart contract state-inconsistency bugs in seconds priyanka bose, dipanjan das, yanju chen, yu feng, christopher kruegel, giovanni vigna ieee security &amp; privacy (oakland) s&amp;p 2022">
-            <span class="venue venue-sec" title="IEEE Security &amp; Privacy (Oakland) 2022">S&amp;P&thinsp;&rsquo;22</span>
+            <span class="venue venue-sec" title="IEEE Security &amp; Privacy (Oakland) 2022">S&amp;P&#8239;&rsquo;22</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/sailfish.pdf" target="_blank" rel="noopener">SAILFISH: Vetting Smart Contract State-Inconsistency Bugs in Seconds</a></div>
               <div class="pub-authors">Priyanka Bose, Dipanjan Das, Yanju Chen, <span class="me">Yu Feng</span>, Christopher Kruegel, Giovanni Vigna<span class="pub-meta"><a class="pub-link" href="/papers/sailfish.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
@@ -1222,14 +1222,14 @@
           <div class="pub-year-label">2021</div>
           <ol class="pub-list">
           <li class="pub" data-area="se" data-award="0" data-search="checking conformance of applications against gui policies zhen zhang, yu feng, michael d. ernst, sebastian porst, isil dillig fse fse 2021">
-            <span class="venue venue-se" title="FSE 2021">FSE&thinsp;&rsquo;21</span>
+            <span class="venue venue-se" title="FSE 2021">FSE&#8239;&rsquo;21</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3468264.3468561" target="_blank" rel="noopener">Checking Conformance of Applications against GUI Policies</a></div>
               <div class="pub-authors">Zhen Zhang, <span class="me">Yu Feng</span>, Michael D. Ernst, Sebastian Porst, Isil Dillig<span class="pub-meta"><a class="pub-link" href="https://dl.acm.org/doi/10.1145/3468264.3468561" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="other" data-award="1" data-search="falx: synthesis-powered visualization authoring chenglong wang, yu feng, ras bodik, isil dillig, alvin cheung, amy j ko chi chi 2021">
-            <span class="venue venue-other" title="CHI 2021">CHI&thinsp;&rsquo;21</span>
+            <span class="venue venue-other" title="CHI 2021">CHI&#8239;&rsquo;21</span>
             <div class="pub-body">
               <div class="pub-title"><a href="https://arxiv.org/pdf/2102.01024.pdf" target="_blank" rel="noopener">Falx: Synthesis-Powered Visualization Authoring</a></div>
               <div class="pub-authors">Chenglong Wang, <span class="me">Yu Feng</span>, Ras Bodik, Isil Dillig, Alvin Cheung, Amy J Ko<span class="pub-meta"><span class="pub-award"><i class="fa-solid fa-trophy"></i> Best Paper Award</span><a class="pub-link" href="https://arxiv.org/pdf/2102.01024.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
@@ -1242,28 +1242,28 @@
           <div class="pub-year-label">2020</div>
           <ol class="pub-list">
           <li class="pub" data-area="se" data-award="1" data-search="summary-based symbolic evaluation for smart contracts yu feng, emina torlak, ras bodik ase ase 2020">
-            <span class="venue venue-se" title="ASE 2020">ASE&thinsp;&rsquo;20</span>
+            <span class="venue venue-se" title="ASE 2020">ASE&#8239;&rsquo;20</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/ase20-solar.pdf" target="_blank" rel="noopener">Summary-Based Symbolic Evaluation for Smart Contracts</a></div>
               <div class="pub-authors"><span class="me">Yu Feng</span>, Emina Torlak, Ras Bodik<span class="pub-meta"><span class="pub-award"><i class="fa-solid fa-trophy"></i> Distinguished Paper Award</span><a class="pub-link" href="/papers/ase20-solar.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="se" data-award="0" data-search="demystifying loops in smart contracts benjamin mariano, yanju chen, yu feng, shuvendu lahiri, isil dillig ase ase 2020">
-            <span class="venue venue-se" title="ASE 2020">ASE&thinsp;&rsquo;20</span>
+            <span class="venue venue-se" title="ASE 2020">ASE&#8239;&rsquo;20</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/ase20-consul.pdf" target="_blank" rel="noopener">Demystifying Loops in Smart Contracts</a></div>
               <div class="pub-authors">Benjamin Mariano, Yanju Chen, <span class="me">Yu Feng</span>, Shuvendu Lahiri, Isil Dillig<span class="pub-meta"><a class="pub-link" href="/papers/ase20-consul.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="program synthesis using deduction-guided reinforcement learning yanju chen, chenglong wang, osbert bastani, isil dillig, yu feng cav cav 2020">
-            <span class="venue venue-pl" title="CAV 2020">CAV&thinsp;&rsquo;20</span>
+            <span class="venue venue-pl" title="CAV 2020">CAV&#8239;&rsquo;20</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/cav20.pdf" target="_blank" rel="noopener">Program Synthesis using Deduction-Guided Reinforcement Learning</a></div>
               <div class="pub-authors">Yanju Chen, Chenglong Wang, Osbert Bastani, Isil Dillig, <span class="me">Yu Feng</span><span class="pub-meta"><a class="pub-link" href="/papers/cav20.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="visualization by example chenglong wang, yu feng, ras bodik, alvin cheung, isil dillig popl popl 2020">
-            <span class="venue venue-pl" title="POPL 2020">POPL&thinsp;&rsquo;20</span>
+            <span class="venue venue-pl" title="POPL 2020">POPL&#8239;&rsquo;20</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/popl20-viser.pdf" target="_blank" rel="noopener">Visualization by Example</a></div>
               <div class="pub-authors">Chenglong Wang, <span class="me">Yu Feng</span>, Ras Bodik, Alvin Cheung, Isil Dillig<span class="pub-meta"><a class="pub-link" href="/papers/popl20-viser.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
@@ -1276,28 +1276,28 @@
           <div class="pub-year-label">2019</div>
           <ol class="pub-list">
           <li class="pub" data-area="se" data-award="0" data-search="oauthlint: an empirical study on oauth bugs in android applications tamjid al rahat, yu feng, yuan tian ase ase 2019">
-            <span class="venue venue-se" title="ASE 2019">ASE&thinsp;&rsquo;19</span>
+            <span class="venue venue-se" title="ASE 2019">ASE&#8239;&rsquo;19</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/ase19-oauth.pdf" target="_blank" rel="noopener">OAuthLint: An Empirical Study on OAuth Bugs in Android Applications</a></div>
               <div class="pub-authors">Tamjid Al Rahat, <span class="me">Yu Feng</span>, Yuan Tian<span class="pub-meta"><a class="pub-link" href="/papers/ase19-oauth.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="se" data-award="0" data-search="maximal multi-layer specification synthesis yanju chen, ruben martins, yu feng fse fse 2019">
-            <span class="venue venue-se" title="FSE 2019">FSE&thinsp;&rsquo;19</span>
+            <span class="venue venue-se" title="FSE 2019">FSE&#8239;&rsquo;19</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/fse19-mars.pdf" target="_blank" rel="noopener">Maximal Multi-layer Specification Synthesis</a></div>
               <div class="pub-authors">Yanju Chen, Ruben Martins, <span class="me">Yu Feng</span><span class="pub-meta"><a class="pub-link" href="/papers/fse19-mars.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="relational verification using reinforcement learning jia chen, jiayi wei, yu feng, osbert bastani, isil dillig oopsla oopsla 2019">
-            <span class="venue venue-pl" title="OOPSLA 2019">OOPSLA&thinsp;&rsquo;19</span>
+            <span class="venue venue-pl" title="OOPSLA 2019">OOPSLA&#8239;&rsquo;19</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/oopsla19-coeus.pdf" target="_blank" rel="noopener">Relational Verification using Reinforcement Learning</a></div>
               <div class="pub-authors">Jia Chen, Jiayi Wei, <span class="me">Yu Feng</span>, Osbert Bastani, Isil Dillig<span class="pub-meta"><a class="pub-link" href="/papers/oopsla19-coeus.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="other" data-award="0" data-search="trinity: an extensible synthesis framework for data science jia chen, ruben martins, yanju chen, yu feng, isil dillig pvldb vldb 2019">
-            <span class="venue venue-other" title="PVLDB 2019">VLDB&thinsp;&rsquo;19</span>
+            <span class="venue venue-other" title="PVLDB 2019">VLDB&#8239;&rsquo;19</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/vldb19-trinity.pdf" target="_blank" rel="noopener">Trinity: An Extensible Synthesis Framework for Data Science</a></div>
               <div class="pub-authors">Jia Chen, Ruben Martins, Yanju Chen, <span class="me">Yu Feng</span>, Isil Dillig<span class="pub-meta"><a class="pub-link" href="/papers/vldb19-trinity.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
@@ -1310,14 +1310,14 @@
           <div class="pub-year-label">2018</div>
           <ol class="pub-list">
           <li class="pub" data-area="pl" data-award="1" data-search="program synthesis using conflict-driven learning yu feng, ruben martins, osbert bastani, isil dillig pldi pldi 2018">
-            <span class="venue venue-pl" title="PLDI 2018">PLDI&thinsp;&rsquo;18</span>
+            <span class="venue venue-pl" title="PLDI 2018">PLDI&#8239;&rsquo;18</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/pldi18-neo.pdf" target="_blank" rel="noopener">Program Synthesis using Conflict-Driven Learning</a></div>
               <div class="pub-authors"><span class="me">Yu Feng</span>, Ruben Martins, Osbert Bastani, Isil Dillig<span class="pub-meta"><span class="pub-award"><i class="fa-solid fa-trophy"></i> Distinguished Paper Award</span><a class="pub-link" href="/papers/pldi18-neo.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="se" data-award="0" data-search="singularity: pattern fuzzing for worst case complexity jiayi wei, jia chen, yu feng, kostas ferles, isil dillig fse fse 2018">
-            <span class="venue venue-se" title="FSE 2018">FSE&thinsp;&rsquo;18</span>
+            <span class="venue venue-se" title="FSE 2018">FSE&#8239;&rsquo;18</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/fse18.pdf" target="_blank" rel="noopener">Singularity: Pattern Fuzzing for Worst Case Complexity</a></div>
               <div class="pub-authors">Jiayi Wei, Jia Chen, <span class="me">Yu Feng</span>, Kostas Ferles, Isil Dillig<span class="pub-meta"><a class="pub-link" href="/papers/fse18.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
@@ -1330,28 +1330,28 @@
           <div class="pub-year-label">2017</div>
           <ol class="pub-list">
           <li class="pub" data-area="sec" data-award="0" data-search="precise detection of side-channel vulnerabilities using quantitative cartesian hoare logic jia chen, yu feng, isil dillig ccs ccs 2017">
-            <span class="venue venue-sec" title="CCS 2017">CCS&thinsp;&rsquo;17</span>
+            <span class="venue venue-sec" title="CCS 2017">CCS&#8239;&rsquo;17</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/ccs17.pdf" target="_blank" rel="noopener">Precise Detection of Side-Channel Vulnerabilities using Quantitative Cartesian Hoare Logic</a></div>
               <div class="pub-authors">Jia Chen, <span class="me">Yu Feng</span>, Isil Dillig<span class="pub-meta"><a class="pub-link" href="/papers/ccs17.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="component-based synthesis of table consolidation and transformation tasks from examples yu feng, ruben martins, jacob van geffen, isil dillig, swarat chaudhuri pldi pldi 2017">
-            <span class="venue venue-pl" title="PLDI 2017">PLDI&thinsp;&rsquo;17</span>
+            <span class="venue venue-pl" title="PLDI 2017">PLDI&#8239;&rsquo;17</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/pldi17-extend.pdf" target="_blank" rel="noopener">Component-based Synthesis of Table Consolidation and Transformation Tasks from Examples</a></div>
               <div class="pub-authors"><span class="me">Yu Feng</span>, Ruben Martins, Jacob Van Geffen, Isil Dillig, Swarat Chaudhuri<span class="pub-meta"><a class="pub-link" href="/papers/pldi17-extend.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="sec" data-award="0" data-search="automated synthesis of semantic malware signatures using maximum satisfiability yu feng, osbert bastani, ruben martins, isil dillig, saswat anand ndss ndss 2017">
-            <span class="venue venue-sec" title="NDSS 2017">NDSS&thinsp;&rsquo;17</span>
+            <span class="venue venue-sec" title="NDSS 2017">NDSS&#8239;&rsquo;17</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/ndss17-astroid.pdf" target="_blank" rel="noopener">Automated Synthesis of Semantic Malware Signatures using Maximum Satisfiability</a></div>
               <div class="pub-authors"><span class="me">Yu Feng</span>, Osbert Bastani, Ruben Martins, Isil Dillig, Saswat Anand<span class="pub-meta"><a class="pub-link" href="/papers/ndss17-astroid.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="component-based synthesis for complex apis yu feng, ruben martins, yuepeng wang, isil dillig, thomas w. reps popl popl 2017">
-            <span class="venue venue-pl" title="POPL 2017">POPL&thinsp;&rsquo;17</span>
+            <span class="venue venue-pl" title="POPL 2017">POPL&#8239;&rsquo;17</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/sypet.pdf" target="_blank" rel="noopener">Component-Based Synthesis for Complex APIs</a></div>
               <div class="pub-authors"><span class="me">Yu Feng</span>, Ruben Martins, Yuepeng Wang, Isil Dillig, Thomas W. Reps<span class="pub-meta"><a class="pub-link" href="/papers/sypet.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
@@ -1364,7 +1364,7 @@
           <div class="pub-year-label">2016</div>
           <ol class="pub-list">
           <li class="pub" data-area="se" data-award="0" data-search="hunter: next-generation code reuse for java yuepeng wang, yu feng, ruben martins, isil dillig, steven p. reiss fse fse 2016">
-            <span class="venue venue-se" title="FSE 2016">FSE&thinsp;&rsquo;16</span>
+            <span class="venue venue-se" title="FSE 2016">FSE&#8239;&rsquo;16</span>
             <div class="pub-body">
               <div class="pub-title">Hunter: Next-Generation Code Reuse for Java</div>
               <div class="pub-authors">Yuepeng Wang, <span class="me">Yu Feng</span>, Ruben Martins, Isil Dillig, Steven P. Reiss</div>
@@ -1377,14 +1377,14 @@
           <div class="pub-year-label">2015</div>
           <ol class="pub-list">
           <li class="pub" data-area="pl" data-award="0" data-search="bottom-up context-sensitive pointer analysis for java yu feng, xinyu wang, isil dillig, thomas dillig aplas aplas 2015">
-            <span class="venue venue-pl" title="APLAS 2015">APLAS&thinsp;&rsquo;15</span>
+            <span class="venue venue-pl" title="APLAS 2015">APLAS&#8239;&rsquo;15</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/aplas15.pdf" target="_blank" rel="noopener">Bottom-up Context-Sensitive Pointer Analysis for Java</a></div>
               <div class="pub-authors"><span class="me">Yu Feng</span>, Xinyu Wang, Isil Dillig, Thomas Dillig<span class="pub-meta"><a class="pub-link" href="/papers/aplas15.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
             </div>
           </li>
           <li class="pub" data-area="pl" data-award="0" data-search="explorer: query- and demand-driven exploration of interprocedural control flow properties yu feng, xinyu wang, isil dillig, calvin lin oopsla oopsla 2015">
-            <span class="venue venue-pl" title="OOPSLA 2015">OOPSLA&thinsp;&rsquo;15</span>
+            <span class="venue venue-pl" title="OOPSLA 2015">OOPSLA&#8239;&rsquo;15</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/oopsla15_explorer.pdf" target="_blank" rel="noopener">EXPLORER: Query- and Demand-Driven Exploration of Interprocedural Control Flow Properties</a></div>
               <div class="pub-authors"><span class="me">Yu Feng</span>, Xinyu Wang, Isil Dillig, Calvin Lin<span class="pub-meta"><a class="pub-link" href="/papers/oopsla15_explorer.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
@@ -1397,7 +1397,7 @@
           <div class="pub-year-label">2014</div>
           <ol class="pub-list">
           <li class="pub" data-area="se" data-award="0" data-search="apposcopy: semantics-based detection of android malware through static analysis yu feng, saswat anand, isil dillig, alex aiken fse fse 2014">
-            <span class="venue venue-se" title="FSE 2014">FSE&thinsp;&rsquo;14</span>
+            <span class="venue venue-se" title="FSE 2014">FSE&#8239;&rsquo;14</span>
             <div class="pub-body">
               <div class="pub-title"><a href="/papers/fse14.pdf" target="_blank" rel="noopener">Apposcopy: Semantics-Based Detection of Android Malware through Static Analysis</a></div>
               <div class="pub-authors"><span class="me">Yu Feng</span>, Saswat Anand, Isil Dillig, Alex Aiken<span class="pub-meta"><a class="pub-link" href="/papers/fse14.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></span></div>
