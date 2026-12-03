@@ -1,5 +1,19 @@
 [
   {
+    "authors": "Ying Li, Yanju Chen, Peiran Wang, Isaac Khabra, Faysal Hossain Shezan, Yu Feng, Yuan Tian",
+    "title": "Beyond Blind Trust and Blind Clicks: Lattice Refinement for MCP Authorization",
+    "venue": "USENIX Security",
+    "year": 2027,
+    "url": "#"
+  },
+  {
+    "authors": "Ying Li, Hongbo Wen, Yanju Chen, Hanzhi Liu, Yuan Tian, Yu Feng",
+    "title": "When Skills Break Their Own Rules: Semantic Fuzzing for Agent Specification Violations",
+    "venue": "USENIX Security",
+    "year": 2027,
+    "url": "#"
+  },
+  {
     "authors": "Yanju Chen, Ying Li, Bosi Zhang, Hanzhi Liu, Hongbo Wen, Yufei Ding, Yuan Tian, Yu Feng",
     "title": "Automated Safety Analysis for Agentic Workflows",
     "venue": "ICSE",
