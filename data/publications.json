@@ -28,6 +28,13 @@
     "url": "#"
   },
   {
+    "authors": "Ying Li, Yanju Chen, Hongbo Wen, Bosi Zhang, Hanzhi Liu, Peiran Wang, Yu Feng, Yuan Tian",
+    "title": "Vigil: Runtime Enforcement of Behavioral Specifications in AI Agent Skills",
+    "venue": "NDSS",
+    "year": 2027,
+    "url": "#"
+  },
+  {
     "authors": "Hongbo Wen, Jingyu Ke, Hanzhi Liu, Yanju Chen, Yu Feng",
     "title": "Revealing Semantic Gaps in Zero-Knowledge Virtual Machines via Obligation-Targeted Semantic Fuzzing",
     "venue": "NDSS",
