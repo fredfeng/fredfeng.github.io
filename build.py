@@ -847,7 +847,7 @@ def build():
       <div class="hero-body">
         <div class="bio">
           <p>{profile["bio"]}</p>
-          <p>{profile["research"]}</p>
+          {"".join(f"<p>{x}</p>" for x in as_list(profile["research"]))}
           {recruiting}
         </div>
         <aside class="side">

@@ -7,12 +7,17 @@
   "university": "UC Santa Barbara",
   "university_url": "https://cs.ucsb.edu/",
   "photo": "/img/me.jpg",
-  "bio": "I am an associate professor in the <a href=\"https://www.cs.ucsb.edu/\" target=\"_blank\">computer science department</a> at UC Santa Barbara. I received my Ph.D. from UT Austin in 2018, where I was advised by Isil Dillig. My group builds automated reasoning tools at the intersection of programming languages, formal verification, and security — with recent focus on zero-knowledge proof systems and safe AI agents. Our work has been recognized with multiple Distinguished/Best Paper Awards at PLDI, CHI, and ASE, and has been supported by NSF, DARPA, Google, and the Ethereum Foundation.",
-  "research": "My research develops principled techniques — rooted in program synthesis, type theory, and constraint solving — to automatically build, verify, and secure software systems. Current focus areas include: <b>(1)</b> formal methods and security for AI agents, ensuring autonomous systems behave safely and correctly through verification and runtime guarantees; <b>(2)</b> compilers and verifiers for zero-knowledge proof circuits, where we have built tools like Tabby and Tessel that detect vulnerabilities and optimize performance in ZK systems deployed in production; <b>(3)</b> smart contract and DeFi security, including attack synthesis and state-inconsistency detection; and <b>(4)</b> synthesis-driven tools for end-user programming, such as data visualization and code transpilation. A unifying theme is combining logical reasoning with learning to push the frontier of what automated tools can guarantee.",
+  "bio": "I am an associate professor in the <a href=\"https://www.cs.ucsb.edu/\" target=\"_blank\">computer science department</a> at UC Santa Barbara. I received my Ph.D. from UT Austin in 2018, where I was advised by Isil Dillig. My group builds automated reasoning tools at the intersection of programming languages, formal verification, and security — with a recent focus on verified software and safe AI agents. Our work has been recognized with multiple Distinguished/Best Paper Awards at PLDI, CHI, and ASE, and has been supported by NSF, DARPA, Google, and the Ethereum Foundation.",
+  "research": [
+    "What does it take to trust software that no person has read? Code is increasingly written by AI, run by AI agents, and attacked with AI. Careful reading, testing, and faith in the author cannot keep up.",
+    "I believe software should carry its own evidence. We call this <a href=\"https://proofware.ai\" target=\"_blank\" rel=\"noopener\">proofware</a>: software that comes with a mathematical proof that it does what it promises, checked by a small trusted kernel. Trust then rests on the proof, whoever or whatever wrote the code.",
+    "Every system makes promises. A programming language has a semantics, a processor has an instruction set, and an agent's skill has rules it claims to follow. Failures live in the gap between the promise and the behavior. My research makes these promises precise enough for a machine to check, and then works to close the gap. Where we can, we prove it closed, from source code down to the bytes that run. Where a full proof is still out of reach, the same specification guides the search for violations or guards the system as it runs. We pursue this idea across programming languages, AI agents, cryptography, and safety-critical systems in general.",
+    "AI makes this vision urgent, and also makes it possible. Models can propose programs, proofs, and counterexamples at a scale no person could, while logic decides which ones to accept. The creative half may be unreliable, as long as the checking half is not."
+  ],
   "recruiting": "",
   "interests": [
     "AI Agent Safety & Verification",
-    "Zero-Knowledge Proofs",
+    "Cryptography",
     "Program Synthesis",
     "Programming Languages",
     "Security"
